@@ -1,3 +1,4 @@
+> **Live App & Latest Code:** [briefready-app-henna.vercel.app](https://briefready-app-henna.vercel.app) • [briefready-app repo](https://github.com/priyanka-codes-29/briefready-app)
 # BriefReady — Requirement Clarity Engine
 
 > **Turn messy client chats into quote-verified, sign-off-ready project briefs — with zero AI guesswork.**
