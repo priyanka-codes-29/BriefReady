@@ -2,6 +2,8 @@
 
 > **Turn messy client chats into quote-verified, sign-off-ready project briefs — with zero AI guesswork.**
 
+**Repository:** [github.com/priyanka-codes-29/BriefReady](https://github.com/priyanka-codes-29/BriefReady)
+
 ---
 
 ## 🌟 What is BriefReady? 
@@ -31,7 +33,7 @@ Most AI tools read a short prompt and *make up* answers (hallucinations). **Brie
 * **🔎 Interactive Proof Highlighting:** On Step 2, hovering over any requirement on the right **lights up the exact quote** inside the locked original message on the left.
 * **🔄 Iterative Client Reply Loop:** Paste a client's reply to re-analyze, track revision history (`v1` → `v2`), and watch the **Brief Completeness** bar climb as gaps get filled.
 * **📄 Sign-Off Ready Exports:** Export a polished **PDF Brief**, copy **Markdown**, or download the structured **JSON Schema** in one click.
-* **☁️ Firebase Firestore Cloud Save:** Analyzed briefs and revisions are automatically saved to **Cloud Firestore** (`briefs` collection).
+* **☁️ Firebase Firestore Cloud Save:** Analyzed briefs and revisions sync to **Cloud Firestore** (`briefs` collection) when configured, with an in-memory/fallback demo mode if offline.
 * **⚡ Never Breaks During Demos:** Powered by **Gemini AI + FastAPI** with a built-in **Verified Fallback** engine so the app still works even if the backend is offline or rate-limited.
 
 ---
@@ -51,7 +53,7 @@ Most AI tools read a short prompt and *make up* answers (hallucinations). **Brie
   * **Clothing Business Website** — Verified vague terms (*"affordable"*, *"ready soon"*) were flagged as `Unclear` and missing budget/payment details were caught.
   * **Modern Portfolio & Blog** — Tested iterative reply loop (`v1 → v2`) to confirm new budget and timeline details moved into `Confirmed` with exact quotes.
   * **Local Tutors MVP App** — Verified structured JSON extraction, priority ranking (`HIGH`/`MEDIUM`/`LOW`), and PDF/Markdown/JSON export.
-  * **Firebase Firestore Sync** — Confirmed analyzed briefs (like `modern_portfolio_blog_v1`) save automatically in real time to the `briefs` collection in Cloud Firestore.
+  * **Firebase Firestore Sync** — Verified client-side Firestore integration and fallback behavior during local testing.
 
 ---
 
@@ -71,7 +73,7 @@ Most AI tools read a short prompt and *make up* answers (hallucinations). **Brie
 * **Frontend:** HTML5, Tailwind CSS, Vanilla JavaScript (`index.html`, `app.js`, `styles.css`, `tailwind.config.js`), `jsPDF`
 * **Backend:** Python, **FastAPI**, Uvicorn, Pydantic (structured JSON validation), ReportLab
 * **AI:** **Google Gemini API** (called safely through the FastAPI backend so secret keys stay hidden)
-* **Database:** **Firebase Firestore** (saves analyzed briefs in real time)
+* **Database:** **Firebase Firestore** (with local/in-memory fallback for offline demos)
 
 ---
 
@@ -132,12 +134,6 @@ Then open **`http://127.0.0.1:5500/index.html`** in Chrome *(or simply use VS Co
 
 ---
 
-## 🔮 What's Next for Round 3?
 
-* **Team & Client Shared Links:** Let clients answer prioritized questions directly from a shareable link.
-* **Version Diff View:** Side-by-side comparison showing exactly what changed from `v1` to `v2`.
-* **Conflict Detection:** Automatically catch impossible combinations (e.g., *"tiny budget"* + *"full custom marketplace"*).
-
----
 
 *Built with care for clarity, honesty, and stress-free software development.*
